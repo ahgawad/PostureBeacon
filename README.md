@@ -32,3 +32,12 @@ PostureBeacon is an independent community project. It is not affiliated with, sp
 This repository does not distribute the original Lumo application, vendor firmware, proprietary source code, cloud services, or original vendor artwork.
 
 PostureBeacon is currently testing software. Use it with hardware you own and please report problems through the repository's issue tracker.
+
+## Related work and acknowledgements
+
+Protocol investigation for PostureBeacon was informed in part by the
+public research and documentation available in
+[LumoLift-Revive](https://github.com/VincentGuigui/LumoLift-Revive).
+
+PostureBeacon is a separate project with an independently developed
+Swift implementation for macOS and iOS.
